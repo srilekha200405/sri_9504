@@ -1,0 +1,1 @@
+print("multi",23*4)
